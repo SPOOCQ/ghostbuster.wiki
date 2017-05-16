@@ -1,5 +1,5 @@
 
-##Advanced Options
+# Advanced Options
 
 The latest (beta) release of GhostBuster supports a number of commandline options and can now be used from the commandline without user-interface and with help of the task scheduler even without further UAC prompts.
 
